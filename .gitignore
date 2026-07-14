@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Dev tooling (local preview + screenshot scripts)
+serve.mjs
+screenshot.mjs
+package.json
+package-lock.json
+
+# Generated screenshots
+temporary screenshots/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
